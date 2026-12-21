@@ -1,9 +1,15 @@
 ---
 title: 'Running'
-date: 2026-11-25
+date: 2026-12-21
 type: running
 
 races:
+  - date: "2026-12"
+    event: "Woodside Ramble"
+    location: "Woodside, CA"
+    distance: "50K Trail"
+    time: "4:29:20"
+    result: "5th Overall (3rd AG)"
   - date: "2026-11"
     event: "Lake Chabot Trail Run"
     location: "Castro Valley, CA"
